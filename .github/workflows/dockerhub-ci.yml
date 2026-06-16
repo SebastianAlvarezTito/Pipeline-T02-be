@@ -38,5 +38,5 @@ jobs:
           file: ./dockerfile-sebastian/Dockerfile
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME_SEBASTIAN }}/sebastian:latest
-            ${{ secrets.DOCKERHUB_USERNAME_SEBASTIAN }}/sebastian:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME_SEBASTIAN }}/springboot-sqlserver:latest
+            ${{ secrets.DOCKERHUB_USERNAME_SEBASTIAN }}/springboot-sqlserver:${{ github.sha }}
