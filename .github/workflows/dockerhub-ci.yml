@@ -3,16 +3,16 @@ name: Docker Hub
 on:
   push:
     branches:
-      - develo
-      - webflux-nosql
+      - main
+      - develop # puedes añadir más ramas
   pull_request:
     branches:
-      - develo
-      - webflux-nosql
+      - main
+      - develop # puedes añadir más ramas
   schedule:
     # Ejecutar todos los días a las 8:00 AM hora Perú (UTC-5) → 1:00 PM UTC
     - cron: '0 13 * * *'
-  workflow_dispatch:
+  workflow_dispatch:  # Permite ejecución manual desde GitHub Actions UI
 
 jobs:
   dockerhub:
